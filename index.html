@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokul | Portfolio</title>
+<meta name="description" content="Gokul: mobile app developer. Builder of SafeHer, a women's safety app.">
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --text:#e8eaf0; --muted:#9aa1b2; --accent:#ff5c8a; --line:#262a33; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f7f7fa; --card:#fff; --text:#16181d; --muted:#5a6170; --line:#e3e5ea; --accent:#d6336c; } }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:64px 16px; }
+  h1 { font-size:clamp(2rem,6vw,2.8rem); line-height:1.15; }
+  h1 span { color:var(--accent); }
+  h2 { font-size:1.1rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:56px 0 16px; }
+  p.lead { color:var(--muted); font-size:1.15rem; margin-top:12px; max-width:560px; }
+  a { color:var(--accent); }
+  .links { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+  .btn { padding:10px 18px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--text); }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; margin-bottom:14px; }
+  .card h3 { font-size:1.2rem; margin-bottom:6px; }
+  .card p { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .tags span { font-size:.8rem; padding:3px 10px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  ul.feat { color:var(--muted); margin:10px 0 0 18px; }
+  footer { margin-top:64px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hi, I'm <span>Gokul</span>.</h1>
+  <p class="lead">Final-year student and mobile app developer. I build apps that keep people safe, starting with SafeHer.</p>
+  <div class="links">
+    <a class="btn primary" href="https://github.com/gokul-sys469">GitHub</a>
+    <a class="btn" href="#projects">Projects</a>
+  </div>
+
+  <h2 id="projects">Projects</h2>
+  <div class="card">
+    <h3><a href="https://github.com/gokul-sys469/safeher">SafeHer</a></h3>
+    <p>A women's safety app for Android, built with React Native and Expo.</p>
+    <ul class="feat">
+      <li>One-tap SOS with live guardian tracking</li>
+      <li>Community safety heatmap, risk gauge and safe routes</li>
+      <li>Fake call, secret triggers (shake, volume, voice) and automatic evidence recording</li>
+      <li>Offline-first sync and an in-app safety chatbot</li>
+    </ul>
+    <div class="tags"><span>TypeScript</span><span>React Native</span><span>Expo</span><span>Jest</span></div>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/gokul-sys469/python-practice">Python Practice</a></h3>
+    <p>Text-processing scripts: word frequency counter and keyword-based sentiment analyser.</p>
+    <div class="tags"><span>Python</span></div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="tags">
+    <span>TypeScript</span><span>JavaScript</span><span>React Native</span><span>Expo</span>
+    <span>Node.js</span><span>Express</span><span>Python</span><span>Git</span>
+  </div>
+
+  <footer>© 2026 Gokul · Hosted on GitHub Pages</footer>
+</main>
+</body>
+</html>
